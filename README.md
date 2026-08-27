@@ -1,4 +1,4 @@
-# 💫 About Me:
+# USMAN 
 Cloud % AI| building hands on projects with AWS, serverless, Kubernetes, and Generative AI, Exploring cloud native architectures, RAG pipelines, AI agents, and modern MLOps tooling while leveling up in multi cloud and infrastructure as code 
 
 ## 🌐 Socials:
