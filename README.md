@@ -1,8 +1,9 @@
 # USMAN 
 Cloud and AI| building and learning hands on projects with AWS, serverless, Kubernetes, and Generative AI, Exploring cloud native architectures, RAG pipelines, AI agents, and modern MLOps tooling while leveling up in multi cloud and infrastructure as code.
 
-<p align="center">
-  <img src="assets/Mountain.png" width="100%">
+<div align="center">
+  <img src="./Assets/Mountain.png" width="100%" alt="Profile Banner">
+</div>
 </p>
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/mohammed-usman-usman) 
